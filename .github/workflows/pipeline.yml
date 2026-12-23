@@ -17,6 +17,7 @@ concurrency: terraform-dev
 jobs:
   terraform:
     runs-on: ubuntu-latest
+    environment: Github 
     defaults:
       run:
         working-directory: Infraestructura
