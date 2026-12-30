@@ -8,9 +8,8 @@ terraform {
     }
   }
 
-  # bucket y region se pasan en "terraform init"
+  # bucket, key y region se pasan en "terraform init"
   backend "s3" {
-    key          = "dev/terraform.tfstate"
     use_lockfile = true
   }
 }

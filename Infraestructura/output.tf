@@ -1,3 +1,4 @@
-output "url" {
-  value = "http://${aws_instance.app.public_ip}"
+output "alb_dns_name" {
+  description = "DNS público del ALB"
+  value       = aws_lb.app.dns_name
 }
