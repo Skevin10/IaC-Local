@@ -1,8 +1,14 @@
 output "vpc_id" {
-  value = aws_vpc.this.id
+  description = "ID de la VPC"
+  value       = module.vpc.vpc_id
 }
 
-output "subnet_id" {
-  value      = aws_subnet.public.id
-  depends_on = [aws_route_table_association.public]
+output "public_subnet_ids" {
+  description = "IDs de las subredes públicas"
+  value       = module.vpc.public_subnets
+}
+
+output "private_subnet_ids" {
+  description = "IDs de las subredes privadas"
+  value       = module.vpc.private_subnets
 }

@@ -1,3 +1,3 @@
 locals {
-  app_port = 80
+  ssm_policy_arn = "arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore"
 }
